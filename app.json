@@ -21,7 +21,8 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.moises.lostpet"
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -30,14 +31,15 @@
       [
         "expo-router",
         {
-          "root": "./app-web"
+          "root": "./app"
         }
       ],
       "@react-native-community/datetimepicker",
       "expo-image",
       "expo-status-bar",
       "@react-native-firebase/auth",
-      "@react-native-firebase/app"
+      "@react-native-firebase/app",
+      "expo-web-browser"
     ]
   }
 }
