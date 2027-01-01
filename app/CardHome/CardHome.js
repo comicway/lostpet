@@ -1,26 +1,25 @@
-import { View, Text, Button, StyleSheet } from 'react-native';
-import { globalStyles } from '../../styles/globalStyles';
-import { COLORS, SIZESFONT } from '../../constants/Theme';
-import { Image as ExpoImage } from 'expo-image';
-import { useRouter } from 'expo-router';
+import { View, Text, Button, StyleSheet } from "react-native";
+import { globalStyles } from "../../styles/globalStyles";
+import { COLORS, SIZESFONT } from "../../constants/Theme";
+import { Image as ExpoImage } from "expo-image";
+import { useRouter } from "expo-router";
 
 const CardHome = ({ mascot }) => {
-
   const router = useRouter();
 
   const goUserPet = () => {
-      router.push(`/UserPet/${mascot.microchip}`);
+    router.push(`/UserPet/${mascot.microchip}`);
   };
 
   return (
     <>
       <View style={globalStyles.cardHome}>
         <ExpoImage
-          source={{uri: mascot.img}}
+          source={{ uri: mascot.img }}
           style={styles.img}
-          contentFit='cover'
+          contentFit="cover"
           transition={1000}
-          cachePolicy='memory-disk'
+          cachePolicy="memory-disk"
         />
         <View style={styles.internoCard}>
           <Text style={styles.textp}>Nombre: {mascot.nombre}</Text>
@@ -32,22 +31,22 @@ const CardHome = ({ mascot }) => {
         </View>
       </View>
     </>
-  )
+  );
 };
 
-export default CardHome
+export default CardHome;
 
 const styles = StyleSheet.create({
-    textp: {
-        color: COLORS.font,
-        fontSize: SIZESFONT.paragraph,
-    },
-    img: {
-        width: 150,
-        height: 200,
-        borderRadius: 6
-    },
-    internoCard: {
-        paddingLeft: 10
-    }
+  textp: {
+    color: COLORS.font,
+    fontSize: SIZESFONT.paragraph,
+  },
+  img: {
+    width: 150,
+    height: 200,
+    borderRadius: 6,
+  },
+  internoCard: {
+    paddingLeft: 10,
+  },
 });
